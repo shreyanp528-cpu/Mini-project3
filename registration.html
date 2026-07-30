@@ -1,0 +1,34 @@
+<html>
+    <head>
+        <title>registration form</title>
+        <script>
+            function passvalues()
+            {
+                var name=document.getelementById("name").value;
+                var email=document.getelementById("email").value;
+                var address=document.getelementById("address").value;
+                localStorage.setItem("name",name);
+                localStorage.setItem("email",email);
+                loaclStorage.setItem("address",address);
+                return;
+
+            }
+        </script>
+    </head>
+    <body>
+    <h1>registration form</h1>
+    <from action="details.html">
+        <fieldset>
+            <legend>registration</legend>
+            <label>name></label>
+            <inputtyp="text"Id="name"/><br><br>
+            <label>email ID</label>
+            <inputtype="email"Id="email"/><br><br>
+            <label>address</label>
+            <inputtype="address"="email"/><br><br>
+            <inputtype="submit"value="submit"onclick="passvalues()"/>        
+        </fieldset>
+        </from>
+        </body>
+        </html>
+
